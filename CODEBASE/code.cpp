@@ -1,15 +1,20 @@
-#include<bits/stdc++.h>
+#include <bits/stdc++.h>
 using namespace std;
 #define ll long long
-#define M 1000000007
+#define ld long double
+#define ii pair<ll, ll>
+#define fi first
+#define se second
+#define pb push_back
 
-auto _=[](){ios::sync_with_stdio(0); cin.tie(0); return 0;}();
-
-map <ll, ll> m;
-ll n, x, r = 1;
-
-int main(){
-    for(cin >> n; n--; m[*({ cin>>x; &x; })]++);
-    for(auto[_, c]: m) r = r * ++c % M;
-    cout << (r + M - 1) % M;
+const ll N = 2e6 + 1509;
+const ll M = 1509;
+const ll P = 1e9 + 7;
+const ll base = 31;
+ll a[N], b[N];
+signed main() {
+    ll n, m, q;
+    cin >> m >> n >> q;
+    for (int i = 1; i <= m; i++) cin >> a[i];
+    for (int i = 1; i <= n; i++) cin >> b[i]
 }
